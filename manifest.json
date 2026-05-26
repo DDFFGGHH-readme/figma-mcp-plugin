@@ -1,0 +1,26 @@
+{
+  "name": "Figma MCP Server",
+  "id": "1572223324912824909",
+  "api": "1.0.0",
+  "editorType": [
+    "figma",
+    "dev"
+  ],
+  "permissions": [],
+  "main": "dist/main.js",
+  "ui": "dist/index.html",
+  "documentAccess": "dynamic-page",
+  "networkAccess": {
+    "allowedDomains": [
+      "https://figma.6ddsssxxxxx.win",
+      "https://fonts.googleapis.com",
+      "https://fonts.gstatic.com"
+    ],
+    "devAllowedDomains": [
+      "https://figma.6ddsssxxxxx.win",
+      "https://fonts.googleapis.com",
+      "https://fonts.gstatic.com"
+    ],
+    "reasoning": "This plugin needs to access the MCP server to get commands from the server."
+  }
+}
