@@ -7,8 +7,8 @@
     "dev"
   ],
   "permissions": [],
-  "main": "main.js",
-  "ui": "index.html",
+  "main": "dist/main.js",
+  "ui": "dist/index.html",
   "documentAccess": "dynamic-page",
   "networkAccess": {
     "allowedDomains": [
